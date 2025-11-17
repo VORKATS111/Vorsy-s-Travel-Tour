@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vorsy's Travel & Tour</title>
+<style>
+    body { margin:0; font-family: Arial, sans-serif; background: #f5f5f5; }
+    header { 
+        background: url('https://images.pexels.com/photos/32156799/pexels-photo-32156799.jpeg') center/cover no-repeat; 
+        padding: 80px 20px; text-align: center; color: white; 
+    }
+    header h1 { font-size: 48px; margin: 0; text-shadow: 2px 2px 5px #000; }
+    header p { font-size: 20px; }
+    nav { background: #003580; padding: 15px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    h2 { color: #003580; }
+    .services, .packages { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
+    footer { background: #003580; color: white; padding: 20px; text-align: center; margin-top: 40px; }
+    .btn { display: inline-block; padding: 12px 20px; background: #ff9900; color: white; text-decoration: none; border-radius: 6px; margin-top: 15px; }
+    .booking-form { background:white; padding:20px; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.15); max-width:600px; margin:auto; }
+    .booking-form input, .booking-form select, .booking-form textarea { width:100%; padding:10px; margin:10px 0; border-radius:5px; border:1px solid #ccc; }
+    .booking-form button { background:#ff9900; color:white; padding:12px 20px; border:none; border-radius:6px; cursor:pointer; }
+    .slider { position: relative; overflow: hidden; border-radius:10px; }
+    .slides { display: flex; transition: transform 0.5s ease-in-out; }
+    .slides img { width: 100%; flex-shrink:0; }
+    .slider-nav { text-align:center; margin-top:10px; }
+    .slider-nav span { display:inline-block; width:12px; height:12px; margin:0 5px; background:#ccc; border-radius:50%; cursor:pointer; }
+    .slider-nav .active { background:#003580; }
+    @media(max-width:768px){ header h1 { font-size:36px; } header p{ font-size:16px; } }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Vorsy's Travel & Tour</h1>
+    <p>Your Gateway to Affordable and Hassle-Free Adventures</p>
+    <a href="#booking" class="btn">Book Now</a>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#packages">Packages</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#booking">Booking</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Vorsy’s Travel & Tour is a customer-focused agency providing affordable, convenient, and high-quality travel experiences. We offer easy online booking, flexible packages, and reliable support for all types of travelers.</p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <img src="https://images.pexels.com/photos/32156799/pexels-photo-32156799.jpeg" style="width:100%; border-radius:10px;" alt="Chocolate Hills"/>
+            <h3>✈ Domestic Tickets</h3>
+            <p>Affordable flights to Bohol & other PH destinations.</p>
+        </div>
+        <div class="card">
+            <img src="https://cdn.pixabay.com/photo/2014/07/29/17/42/bohol-beach-404254_1280.jpg" style="width:100%; border-radius:10px;" alt="Alona Beach"/>
+            <h3>🏨 Hotel & Resort Booking</h3>
+            <p>Beachfront resorts in Panglao, Anda, and Tagbilaran.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.openai.com/static-rsc-1/1WaV7w9qc4fHtkJW2hmLh19_ejqhvRv8Yt4JYOBsf5xiNTq8z3GujBbhhqE2KnaGwNsjTWXVMf-w_6FR_p3jjAL8O3Qxz8QoOrehVRxUK3oH4sPavCm87V8Nxxfi67GGdpdKbD_hesOSYkQhMIQ-Xg" style="width:100%; border-radius:10px;" alt="Hinagdanan Cave"/>
+            <h3>🚐 Bohol Day Tours</h3>
+            <p>Countryside + Island Hopping + Adventure Tours.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.openai.com/static-rsc-1/KX9rOoMMiLWAqN65zN2lc4L-noSvvSB9BMWFGhFP8X8nZv6CXhOg7Uyyq6ozrv2s5wvn1lMmAaRyRr-XPjTEzj6sB7zrznLg5qxXdhjx0TJXUpROdKg50lq8RN5R5VCQevItXkv219AwvGHc08VVsQ" style="width:100%; border-radius:10px;" alt="Loboc River Cruise"/>
+            <h3>📄 Travel Assistance</h3>
+            <p>Guidance for itineraries & travel requirements.</p>
+        </div>
+    </div>
+</section>
+
+<section id="packages">
+    <h2>Featured Bohol Travel Packages</h2>
+    <div class="packages">
+        <div class="card">
+            <img src="https://images.pexels.com/photos/32156799/pexels-photo-32156799.jpeg" style="width:100%; border-radius:10px;" alt="Chocolate Hills"/>
+            <h3>Chocolate Hills Adventure</h3>
+            <p>Viewing Deck + Countryside Tour</p>
+        </div>
+        <div class="card">
+            <img src="https://images.openai.com/static-rsc-1/1WaV7w9qc4fHtkJW2hmLh19_ejqhvRv8Yt4JYOBsf5xiNTq8z3GujBbhhqE2KnaGwNsjTWXVMf-w_6FR_p3jjAL8O3Qxz8QoOrehVRxUK3oH4sPavCm87V8Nxxfi67GGdpdKbD_hesOSYkQhMIQ-Xg" style="width:100%; border-radius:10px;" alt="Hinagdanan Cave"/>
+            <h3>Hinagdanan Cave Tour</h3>
+            <p>Underground Cave + Lagoon Swimming</p>
+        </div>
+        <div class="card">
+            <img src="https://images.openai.com/static-rsc-1/KX9rOoMMiLWAqN65zN2lc4L-noSvvSB9BMWFGhFP8X8nZv6CXhOg7Uyyq6ozrv2s5wvn1lMmAaRyRr-XPjTEzj6sB7zrznLg5qxXdhjx0TJXUpROdKg50lq8RN5R5VCQevItXkv219AwvGHc08VVsQ" style="width:100%; border-radius:10px;" alt="Loboc River Cruise"/>
+            <h3>Loboc River Cruise Tour</h3>
+            <p>Buffet Lunch + Scenic River Ride</p>
+        </div>
+        <div class="card">
+            <img src="https://cdn.pixabay.com/photo/2020/04/13/04/39/bohol-koboldmaki-tarsier-5033793_1280.jpg" style="width:100%; border-radius:10px;" alt="Tarsier Sanctuary"/>
+            <h3>Tarsier Sanctuary Experience</h3>
+            <p>Nature & Wildlife Encounter</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Gallery: Bohol Highlights</h2>
+    <div class="slider">
+        <div class="slides">
+            <img src="https://images.pexels.com/photos/32156799/pexels-photo-32156799.jpeg" alt="Chocolate Hills"/>
+            <img src="https://images.openai.com/static-rsc-1/1WaV7w9qc4fHtkJW2hmLh19_ejqhvRv8Yt4JYOBsf5xiNTq8z3GujBbhhqE2KnaGwNsjTWXVMf-w_6FR_p3jjAL8O3Qxz8QoOrehVRxUK3oH4sPavCm87V8Nxxfi67GGdpdKbD_hesOSYkQhMIQ-Xg" alt="Hinagdanan Cave"/>
+            <img src="https://images.openai.com/static-rsc-1/KX9rOoMMiLWAqN65zN2lc4L-noSvvSB9BMWFGhFP8X8nZv6CXhOg7Uyyq6ozrv2s5wvn1lMmAaRyRr-XPjTEzj6sB7zrznLg5qxXdhjx0TJXUpROdKg50lq8RN5R5VCQevItXkv219AwvGHc08VVsQ" alt="Loboc River Cruise"/>
+            <img src="https://cdn.pixabay.com/photo/2020/04/13/04/39/bohol-koboldmaki-tarsier-5033793_1280.jpg" alt="Tarsier Sanctuary"/>
+        </div>
+    </div>
+</section>
+
+<section id="booking">
+    <h2>Online Booking</h2>
+    <div class="booking-form">
+        <input type="text" placeholder="Full Name" required/>
+        <input type="email" placeholder="Email" required/>
+        <input type="tel" placeholder="Phone Number" required/>
+        <select required>
+            <option value="">Select Package</option>
+            <option>Chocolate Hills Adventure</option>
+            <option>Hinagdanan Cave Tour</option>
+            <option>Loboc River Cruise Tour</option>
+            <option>Tarsier Sanctuary Experience</option>
+        </select>
+        <textarea placeholder="Additional Requests" rows="4"></textarea>
+        <button>Submit Booking</button>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Email:</strong> vorsystravelandtours@gmail.com</p>
+    <p><strong>Phone:</strong> 09XX-XXX-XXXX</p>
+    <p><strong>Facebook:</strong> Vorsy's Travel & Tour</p>
+</section>
+
+<footer>
+    © 2025 Vorsy’s Travel & Tour — All Rights Reserved.
+</footer>
+
+<script>
+    // Simple slider
+    const slides = document.querySelector('.slides');
+    const images = slides.querySelectorAll('img');
+    let index = 0;
+    setInterval(() => {
+        index = (index + 1) % images.length;
+        slides.style.transform = `translateX(${-index * 100}%)`;
+    }, 4000);
+</script>
+
+</body>
+</html>
+
+
+
